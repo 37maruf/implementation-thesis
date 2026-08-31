@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.0+cpu
+torch-geometric>=2.6
+streamlit>=1.32
+scikit-learn>=1.5
+pandas>=2.0
+numpy>=1.24
